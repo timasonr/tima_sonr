@@ -1,33 +1,32 @@
-# TimaSonr — лендинг
+<a href="https://timasonr.github.io/tima_sonr/en/"><img src="https://raw.githubusercontent.com/TimaSonr/timasonr/main/assets/header.svg" width="100%" alt="TimaSonr — I increase conversions and sales through websites, MVPs and automation"></a>
 
-Next.js 16 (статический экспорт), RU/EN. Тексты — в `src/data/content.ts`.
+**[Open the site →](https://timasonr.github.io/tima_sonr/en/)** &nbsp;·&nbsp; [RU](https://timasonr.github.io/tima_sonr/ru/)
 
-## Разработка
+Source of my personal site: services, cases, process, FAQ and contacts on one page. The design is built like a printed poster: vermilion, black ink and newsprint, one heavy condensed typeface, flat shapes instead of icons.
+
+## Stack
+
+Next.js 16 with static export · React · TypeScript · GitHub Pages via Actions
+
+Three languages: English, Russian, Serbian. All texts are in `src/i18n/messages`, contacts and stack in `src/data/site.ts`.
+
+## Run locally
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000/ru
+npm run dev      # http://localhost:3000/en
 ```
 
-## Деплой на GitHub Pages
+## Deploy
 
-1. Создайте репозиторий на GitHub и запушьте `site` в ветку `main` (корень репозитория = эта папка).
-2. На GitHub: **Settings → Pages → Build and source → GitHub Actions**.
-3. Каждый push в `main` запускает `.github/workflows/deploy.yml`: сборка `npm run build` → папка `out` → публикация.
+Every push to `main` runs `.github/workflows/deploy.yml`: `npm run build` → `out/` → GitHub Pages. The workflow sets `basePath` through `NEXT_PUBLIC_BASE_PATH`; leave it empty for a custom domain.
 
-Адрес сайта:
-- репозиторий `username.github.io` → `https://username.github.io/`
-- любой другой репозиторий `name` → `https://username.github.io/name/`
-
-`basePath` (`/name`) workflow подставляет сам через `NEXT_PUBLIC_BASE_PATH`.
-Для кастомного домена оставьте переменную пустой (уберите шаг "Set base path" или задайте пустое значение).
-
-Локальная проверка сборки как на Pages:
+Check a Pages build locally:
 
 ```powershell
-$env:NEXT_PUBLIC_BASE_PATH='/name'; npm run build   # результат в out/
+$env:NEXT_PUBLIC_BASE_PATH='/tima_sonr'; npm run build   # output in out/
 ```
 
-## Фото
+---
 
-Положите вырезанное фото (PNG с прозрачным фоном) в `public/portrait.png`.
+Have a task? [Telegram](https://t.me/tima_sonr) · [WhatsApp](https://wa.me/message/EFIOKYWDKIGPM1) · [sonrtima@gmail.com](mailto:sonrtima@gmail.com)
