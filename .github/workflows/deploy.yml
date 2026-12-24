@@ -28,14 +28,8 @@ jobs:
       - run: npm ci
 
       - name: Set base path
-        # user.github.io -> корень; обычный репозиторий -> /<repo>
-        run: |
-          REPO="${GITHUB_REPOSITORY#*/}"
-          if [[ "$REPO" == *.github.io ]]; then
-            echo "NEXT_PUBLIC_BASE_PATH=" >> "$GITHUB_ENV"
-          else
-            echo "NEXT_PUBLIC_BASE_PATH=/$REPO" >> "$GITHUB_ENV"
-          fi
+        # Сайт на собственном домене timasonr.com — отдаём от корня.
+        run: echo "NEXT_PUBLIC_BASE_PATH=" >> "$GITHUB_ENV"
 
       - run: npm run build
 
