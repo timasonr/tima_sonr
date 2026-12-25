@@ -1,3 +1,5 @@
+export const SITE_URL = 'https://timasonr.com';
+
 export const CONTACTS = {
     telegram: 'https://t.me/tima_sonr',
     telegramHandle: '@tima_sonr',
