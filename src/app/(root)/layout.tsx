@@ -3,7 +3,6 @@ import { defaultLocale } from '@/i18n/config';
 
 export const metadata: Metadata = {
     title: 'TimaSonr',
-    robots: { index: false },
 };
 
 /** Корневой layout только для редиректа с "/" на язык. Основной сайт живёт в [lang]. */
