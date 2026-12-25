@@ -2,9 +2,8 @@ import type { Metadata, Viewport } from 'next';
 import { Fira_Sans_Extra_Condensed, Golos_Text } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import '../globals.css';
-import { getMessages, isLocale, locales, ogLocale } from '@/i18n';
-
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+import { defaultLocale, getMessages, isLocale, locales, ogLocale } from '@/i18n';
+import { SITE_URL } from '@/data/site';
 
 const display = Fira_Sans_Extra_Condensed({
     subsets: ['latin', 'latin-ext', 'cyrillic'],
@@ -40,12 +39,18 @@ export async function generateMetadata({
         title: meta.title,
         description: meta.description,
         alternates: {
-            languages: Object.fromEntries(locales.map((l) => [l, `${BASE_PATH}/${l}/`])),
+            canonical: `${SITE_URL}/${lang}/`,
+            // Google принимает hreflang только с полным адресом (https://...).
+            languages: {
+                ...Object.fromEntries(locales.map((l) => [l, `${SITE_URL}/${l}/`])),
+                'x-default': `${SITE_URL}/${defaultLocale}/`,
+            },
         },
         openGraph: {
             title: meta.title,
             description: meta.description,
             type: 'website',
+            url: `${SITE_URL}/${lang}/`,
             locale: ogLocale[lang],
         },
     };
