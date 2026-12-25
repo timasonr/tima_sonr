@@ -3,9 +3,9 @@ import type { Content } from '@/i18n/types';
 
 export const sr: Content = {
     meta: {
-        title: 'TimaSonr — konverzija i prodaja kroz sajtove, MVP i automatizaciju',
+        title: 'Izrada sajtova koji donose upite — Srbija | TimaSonr',
         description:
-            'Povećavam konverziju i prodaju kroz sajtove, MVP i automatizaciju procesa. Preuzimam sve: od ideje i dizajna do lansiranja i merenja.',
+            'Izrada sajtova i landing stranica za firme u Srbiji. Dizajn, kod i lansiranje radi jedna osoba, za 1–3 nedelje. Tačnu cenu znate pre početka rada.',
     },
     nav: {
         services: 'Šta radim',
@@ -37,7 +37,7 @@ export const sr: Content = {
         items: [
             {
                 id: 'sites',
-                title: 'Sajtovi i landing stranice za konverziju',
+                title: 'Izrada sajtova i landing stranica',
                 pain: 'Imate saobraćaj, a malo prijava? Sajt treba da prodaje, ne samo da izgleda lepo.',
                 items: [
                     'Struktura i ponuda po vašoj publici',
@@ -180,7 +180,7 @@ export const sr: Content = {
         title: 'Česta pitanja',
         items: [
             {
-                q: 'Koliko košta rad i koliko traje?',
+                q: 'Koliko košta izrada sajta i koliko traje?',
                 a: 'Zavisi od zadatka. Landing obično 1–3 nedelje, MVP 3–6 nedelja, automatizacija od nedelje. Posle kratkog brifa dam tačnu cenu i rok, pre početka rada.',
             },
             {
